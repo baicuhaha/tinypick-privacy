@@ -18,54 +18,60 @@ article{display:none}article:target,main:not(:has(article:target)) #zh-CN{displa
 <body><main>
 <nav><b>TinyPick</b><a href="#zh-CN">简体中文</a><a href="#zh-TW">繁體中文</a><a href="#en">English</a></nav>
 <article id="zh-CN" lang="zh-CN">
-<h1>拾帧隐私政策</h1><small>更新于 2026 年 12 月 17 日 · 扩展版本 0.7.9</small>
+<h1>拾帧隐私政策</h1><small>更新于 2026 年 12 月 21 日</small>
 <aside>图片压缩、视频解码和截图裁剪都在你的设备上完成。扩展不向开发者服务器上传文件、截图或浏览记录。读取网页媒体时，浏览器可能需要访问原网站或媒体服务器。</aside>
 <h2>使用功能时会处理哪些信息？</h2>
 <p><b>本地压缩。</b>扩展读取你选择或拖入的图片，包括文件名、格式、大小和图像内容，用于处理、预览及保存。原图及部分输出文件可能含有位置、拍摄时间等元数据，请在分享前检查。</p>
 <p><b>网页图片拾取。</b>开启后，扩展在当前页面处理鼠标或触摸位置、点击和相关按键，识别图片、背景图和画布，读取选中内容的地址、尺寸和像素，用于高亮、压缩或下载。扩展不保存操作记录。</p>
 <p><b>视频取帧。</b>扩展识别当前页面中的播放器，读取视频地址、尺寸、播放时间和画面，用于选择视频、预览及导出。选择视频时，扩展可能自动请求媒体索引和视频片段，检验能否按当前播放画质取帧。</p>
-<p><b>可见区域截图。</b>只有你点击截取可见画面时，扩展才会临时捕获当前标签页的整个可见区域，其中可能包含视频以外的个人信息。扩展在本地裁剪，仅提供视频区域的预览和下载。画面内的字幕、通知或其他遮挡可能保留。</p>
+<p><b>水印检测和修复（仅限支持此功能的版本）。</b>取帧面板打开且可直接读取原画时，扩展会在内存中暂存最多 8 张缩小的亮度和颜色特征图，切换视频或关闭面板时清除。检测和 AI 修复均在本地进行，模型随扩展安装，不额外请求视频或自动截屏。修复结果可另存为 PNG。</p>
+<p><b>可见区域截图。</b>只有你点击截取可见画面或截图去水印时，扩展才会临时捕获当前标签页的整个可见区域，其中可能包含视频以外的个人信息。扩展在本地裁剪，仅提供视频区域的预览、编辑和下载。画面内的字幕、通知或其他遮挡可能保留。</p>
 <h2>权限和网络请求</h2>
 <p>你启动工具后，扩展使用 activeTab 和 scripting 在当前标签页运行拾取或取帧面板。需要跨域读取时，扩展可单独申请 HTTP 或 HTTPS 站点权限。授权范围是该协议下的整个主机，后续使用时可继续生效。</p>
 <p>原网站或媒体服务商可收到你的 IP 地址、请求的资源网址及其查询参数（可能含临时访问签名）、请求头和视频字节范围。同源请求可能携带浏览器现有的登录信息。扩展后台读取跨域媒体时不附加 Cookie。HTTP 请求不加密，请优先使用 HTTPS 来源。服务商按各自的隐私政策处理请求和日志。</p>
 <h2>保存多久？如何删除？</h2>
-<p>扩展只在本地持久保存语言和下载方式偏好。关闭工具或页面后，扩展不保留媒体副本或截图历史。浏览器可能另行管理缓存和下载记录。你可以在扩展中修改偏好，在 Chrome 的扩展程序管理页面撤销站点权限或卸载扩展以清除其本地设置。下载文件、浏览器缓存和下载记录需自行删除。</p>
+<p>扩展只在本地持久保存语言和下载方式偏好。关闭工具或页面后，扩展不保留媒体副本或截图历史。浏览器可能另行管理缓存和下载记录。你可以在扩展中修改偏好，在浏览器的扩展管理页（Chrome 中为 <code>chrome://extensions</code>，Edge 中为 <code>edge://extensions</code>）撤销站点权限或卸载扩展以清除其本地设置。下载文件、浏览器缓存和下载记录需自行删除。</p>
 <h2>使用限制与联系</h2>
 <p>扩展不使用广告或第三方分析服务，不出售用户数据，不将数据用于广告、用户画像或信用评估。扩展仅为上述用户功能使用和传输数据，遵守 Chrome 网上应用店的<a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">用户数据有限使用要求</a>。</p>
-<p>政策变化会在本页更新。隐私问题请通过 Chrome 网上应用店“拾帧”详情页列出的开发者联系邮箱提出。</p>
+<p>Edge 用户也可查阅<a href="https://learn.microsoft.com/en-us/legal/microsoft-edge/extensions/developer-policies">Microsoft Edge 加载项开发者政策</a>。</p>
+<p>政策变化会在本页更新。隐私问题请通过扩展商店中“拾帧”详情页列出的开发者联系邮箱提出。</p>
 </article>
 <article id="zh-TW" lang="zh-TW">
-<h1>拾幀隱私權政策</h1><small>更新於 2026 年 12 月 17 日 · 擴充功能版本 0.7.9</small>
+<h1>拾幀隱私權政策</h1><small>更新於 2026 年 12 月 21 日</small>
 <aside>圖片壓縮、影片解碼與截圖裁切均在你的裝置上完成。擴充功能不會將檔案、截圖或瀏覽紀錄上傳至開發人員的伺服器。讀取網頁媒體時，瀏覽器可能需要連線至原網站或媒體伺服器。</aside>
 <h2>使用功能時會處理哪些資訊？</h2>
 <p><b>本機壓縮。</b>讀取你選擇或拖入的圖片檔名、格式、大小及內容，用於處理、預覽與儲存。原圖或部分輸出檔案可能保留位置、拍攝時間等中繼資料，分享前請先確認。</p>
 <p><b>網頁圖片擷取。</b>啟用後，在目前頁面處理滑鼠或觸控位置、點擊與相關按鍵，辨識圖片、背景圖及畫布，讀取所選內容的網址、尺寸與像素，以便標示、壓縮或下載。不保留操作紀錄。</p>
 <p><b>影片取幀。</b>辨識目前頁面的播放器，讀取影片網址、尺寸、播放時間及畫面，用於選取、預覽及匯出。選取影片時可能自動要求媒體索引與影片片段，以判斷能否以目前畫質取幀。</p>
-<p><b>可見區域截圖。</b>只有你點擊擷取可見畫面時，才會暫時擷取目前分頁的整個可見區域，可能包含影片以外的個人資訊。擴充功能在本機裁切，僅供預覽及下載影片區域。字幕、通知與遮擋可能保留。</p>
+<p><b>浮水印偵測與修復（僅限支援此功能的版本）。</b>取幀面板開啟且可直接讀取原始畫面時，擴充功能會在記憶體暫存最多 8 張縮小的亮度與色彩特徵圖，切換影片或關閉面板時清除。偵測與 AI 修復都在本機進行，模型隨擴充功能安裝，不會額外要求影片或自動截圖。修復結果可另存為 PNG。</p>
+<p><b>可見區域截圖。</b>只有你點擊擷取可見畫面或截圖去浮水印時，才會暫時擷取目前分頁的整個可見區域，可能包含影片以外的個人資訊。擴充功能在本機裁切，僅供預覽、編輯及下載影片區域。字幕、通知與遮擋可能保留。</p>
 <h2>權限與網路請求</h2>
 <p>啟動工具時，擴充功能透過 activeTab 和 scripting 在目前分頁顯示操作面板。跨來源讀取時可個別要求 HTTP 或 HTTPS 網站權限。授權適用於該通訊協定下的整個主機，後續使用時仍可生效。</p>
 <p>原網站或媒體服務商可收到 IP 位址、資源網址與查詢參數（可能包含暫時存取簽章）、請求標頭和影片位元組範圍。同來源請求可能附帶瀏覽器既有的登入資訊。擴充功能在背景跨來源讀取時不附加 Cookie。HTTP 請求未加密，建議優先使用 HTTPS。服務商依各自的隱私權政策處理請求與紀錄。</p>
 <h2>儲存與刪除</h2>
-<p>擴充功能只在本機持久儲存語言和下載偏好。關閉工具或分頁後，不保留媒體副本或截圖歷史。你可變更偏好，在 Chrome 擴充功能管理頁面撤銷網站權限，或移除擴充功能以清除本機設定。下載檔案、瀏覽器快取及下載紀錄需自行刪除。</p>
+<p>擴充功能只在本機持久儲存語言和下載偏好。關閉工具或分頁後，不保留媒體副本或截圖歷史。你可變更偏好，在瀏覽器的擴充功能管理頁面（Chrome 中為 <code>chrome://extensions</code>，Edge 中為 <code>edge://extensions</code>）撤銷網站權限，或移除擴充功能以清除本機設定。下載檔案、瀏覽器快取及下載紀錄需自行刪除。</p>
 <h2>使用限制與聯絡方式</h2>
 <p>擴充功能不採用廣告或第三方分析服務，不出售使用者資料，不將資料用於廣告、建立使用者輪廓或信用評估。僅為上述功能使用及傳輸資料，遵守 Chrome 線上應用程式商店的<a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">使用者資料有限使用規定</a>。</p>
-<p>政策變更將在本頁更新。如有疑問，請透過 Chrome 線上應用程式商店「拾幀」頁面列出的開發人員電子郵件聯絡。</p>
+<p>Edge 使用者也可參閱<a href="https://learn.microsoft.com/en-us/legal/microsoft-edge/extensions/developer-policies">Microsoft Edge 附加元件開發人員原則</a>。</p>
+<p>政策變更將在本頁更新。如有疑問，請透過擴充功能商店中「拾幀」頁面列出的開發人員電子郵件聯絡。</p>
 </article>
 <article id="en" lang="en">
-<h1>Privacy policy</h1><small>TinyPick · Updated December 17, 2026 · Version 0.7.9</small>
+<h1>Privacy policy</h1><small>TinyPick · Updated December 21, 2026</small>
 <aside>Compression, decoding and cropping run on your device. The extension does not upload files, screenshots or browsing history to the developer. Loading web media may require requests to the original site or media host.</aside>
 <h2>What the extension processes</h2>
 <p><b>Local compression.</b> The extension reads the name, format, size and contents of images you choose or drop into the popup to process, preview and save them. Originals and some outputs may retain metadata such as location or capture time. Check before sharing.</p>
 <p><b>Picking images.</b> While the picker is active, it handles pointer and touch positions, clicks and relevant keystrokes on the current page to identify images, backgrounds and canvases. It reads selected media URLs, dimensions and pixels to highlight, compress or download images. It does not keep an activity log.</p>
 <p><b>Video frames.</b> The extension identifies players on the current page and uses video URLs, dimensions, playback times and frames for selection, preview and export. Selecting a video may automatically request its index and media segments to check whether the current playback quality is available.</p>
-<p><b>Visible area capture.</b> Only when you click the screen capture action does the extension temporarily capture the entire visible area of the active tab. This can include personal information outside the player. It crops locally and offers only the video region for preview and download. Subtitles, notifications and overlays within that region may remain.</p>
+<p><b>Watermark detection and repair (where available).</b> While the frame panel is open and direct frame access is available, the extension holds up to eight reduced brightness and color maps in memory. It discards them when you switch videos or close the panel. The AI model is bundled with the extension. Detection and repair run locally without extra media requests or automatic screen captures. You can save a repaired PNG copy.</p>
+<p><b>Visible area capture.</b> Only when you click the screen capture or Capture &amp; edit button does the extension temporarily capture the entire visible area of the active tab. This can include personal information outside the player. It crops locally and offers only the video region for preview, editing and download. Subtitles, notifications and overlays within that region may remain.</p>
 <h2>Permissions and network requests</h2>
 <p>When you launch a tool, activeTab and scripting let the extension run its controls in the current tab. For cross-origin resources, it may request optional access to an HTTP or HTTPS host. Permission covers that host under the specified scheme and may remain in effect for future sessions.</p>
 <p>The original site or media provider can receive your IP address, resource URL and query parameters (including temporary access signatures), request headers and video byte ranges. Same-origin requests may include existing browser credentials. Background cross-origin media requests omit cookies. HTTP is unencrypted. Prefer HTTPS sources. Providers manage requests and logs under their own policies.</p>
 <h2>Retention and your controls</h2>
-<p>The extension persists only language and download preferences locally. It keeps no media archive or screenshot history after the tool or page closes. Change preferences in the popup, revoke site access in Chrome extension settings or uninstall to clear extension settings. Manage downloaded files, browser caches and download history separately.</p>
+<p>The extension persists only language and download preferences locally. It keeps no media archive or screenshot history after the tool or page closes. Change preferences in the popup, revoke site access in your browser’s extension settings (<code>chrome://extensions</code> in Chrome or <code>edge://extensions</code> in Edge) or uninstall to clear extension settings. Manage downloaded files, browser caches and download history separately.</p>
 <h2>Limited use and contact</h2>
 <p>The extension does not use advertising or third-party analytics, sell data or use it for advertising, profiling or credit assessment. Its use and transfer of information is limited to the features described here and follows the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Chrome Web Store Limited Use requirements</a>.</p>
-<p>Changes will appear on this page. For privacy questions, use the developer contact email on the TinyPick listing in the Chrome Web Store.</p>
+<p>Edge users can also review the <a href="https://learn.microsoft.com/en-us/legal/microsoft-edge/extensions/developer-policies">Microsoft Edge Add-ons developer policies</a>.</p>
+<p>Changes will appear on this page. For privacy questions, use the developer contact email on the TinyPick listing in your browser’s extension store.</p>
 </article>
 </main></body></html>
